@@ -1,0 +1,14 @@
+{
+  "appId": "com.chitracoffeebar.ops",
+  "appName": "Chitra Coffee Bar",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#451a03"
+    }
+  }
+}
